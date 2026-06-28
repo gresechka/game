@@ -1,0 +1,64 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Scenes/BackGroundMenu.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/Card.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/CardDeck.tscn" type="PackedScene" id=3]
+
+[node name="CardSystem" type="Node2D"]
+
+[node name="BackGround" parent="." instance=ExtResource( 1 )]
+margin_left = 0.0
+margin_top = 0.0
+margin_right = 640.0
+margin_bottom = 360.0
+
+[node name="Card" parent="." instance=ExtResource( 2 )]
+margin_left = 72.0
+margin_top = 64.0
+margin_right = 72.0
+margin_bottom = 64.0
+
+[node name="Card1" parent="." instance=ExtResource( 2 )]
+margin_left = 152.0
+margin_top = 64.0
+margin_right = 152.0
+margin_bottom = 64.0
+
+[node name="Card2" parent="." instance=ExtResource( 2 )]
+margin_left = 232.0
+margin_top = 64.0
+margin_right = 232.0
+margin_bottom = 64.0
+
+[node name="Card3" parent="." instance=ExtResource( 2 )]
+margin_left = 312.0
+margin_top = 64.0
+margin_right = 312.0
+margin_bottom = 64.0
+
+[node name="Card4" parent="." instance=ExtResource( 2 )]
+margin_left = 72.0
+margin_top = 176.0
+margin_right = 72.0
+margin_bottom = 176.0
+
+[node name="Card5" parent="." instance=ExtResource( 2 )]
+margin_left = 152.0
+margin_top = 176.0
+margin_right = 152.0
+margin_bottom = 176.0
+
+[node name="Card6" parent="." instance=ExtResource( 2 )]
+margin_left = 232.0
+margin_top = 176.0
+margin_right = 232.0
+margin_bottom = 176.0
+
+[node name="Card7" parent="." instance=ExtResource( 2 )]
+margin_left = 312.0
+margin_top = 176.0
+margin_right = 312.0
+margin_bottom = 176.0
+
+[node name="CardDeck" parent="." instance=ExtResource( 3 )]
+position = Vector2( 440, 88 )

@@ -1,0 +1,67 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://Scenes/BackGroundMenu.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Textures/Podrobnosti_Del.png" type="Texture" id=2]
+[ext_resource path="res://Scripts/DonaterPage.gd" type="Script" id=3]
+[ext_resource path="res://Animations/Fonts/anothercastle31.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://Textures/donatersimage-sheet.png" type="Texture" id=5]
+[ext_resource path="res://Textures/ArrowButtonPressed.png" type="Texture" id=6]
+[ext_resource path="res://Textures/ArrowButton.png" type="Texture" id=7]
+
+[sub_resource type="DynamicFont" id=1]
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 4 )
+
+[node name="DonaterPage" type="CanvasLayer"]
+script = ExtResource( 3 )
+
+[node name="Control" parent="." instance=ExtResource( 1 )]
+
+[node name="PageRight" type="TouchScreenButton" parent="."]
+position = Vector2( 112, 128 )
+normal = ExtResource( 7 )
+pressed = ExtResource( 6 )
+
+[node name="ImageDonater" type="Sprite" parent="."]
+position = Vector2( 307, 166 )
+scale = Vector2( 0.3, 0.3 )
+texture = ExtResource( 5 )
+hframes = 13
+frame = 10
+
+[node name="PageLeft" type="TouchScreenButton" parent="."]
+position = Vector2( 498, 159 )
+rotation = 3.14159
+normal = ExtResource( 7 )
+pressed = ExtResource( 6 )
+
+[node name="ThxDonater" type="Label" parent="."]
+margin_left = 39.0
+margin_top = 18.0
+margin_right = 455.0
+margin_bottom = 30.0
+rect_scale = Vector2( 1.3, 1.3 )
+custom_fonts/font = SubResource( 1 )
+text = "спасибо за донат: vaas!"
+align = 1
+
+[node name="exit" type="TouchScreenButton" parent="."]
+position = Vector2( 597, 6 )
+scale = Vector2( 2, 2 )
+normal = ExtResource( 2 )
+
+[node name="Text" type="Label" parent="."]
+margin_left = 39.0
+margin_top = 295.0
+margin_right = 455.0
+margin_bottom = 307.0
+rect_scale = Vector2( 1.3, 1.3 )
+custom_fonts/font = SubResource( 1 )
+text = "безумие это"
+align = 1
+autowrap = true
+
+[connection signal="pressed" from="PageRight" to="." method="_on_PageRight_pressed"]
+[connection signal="pressed" from="PageLeft" to="." method="_on_PageLeft_pressed"]
+[connection signal="released" from="exit" to="." method="exit"]

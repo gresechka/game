@@ -1,0 +1,626 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://Textures/quest_background.png" type="Texture" id=1]
+[ext_resource path="res://Textures/Inventory_Slot.png" type="Texture" id=2]
+[ext_resource path="res://Scripts/InventContainer.gd" type="Script" id=3]
+[ext_resource path="res://Textures/Podrobnosti_Del.png" type="Texture" id=4]
+[ext_resource path="res://Scripts/Equip.gd" type="Script" id=5]
+[ext_resource path="res://Scenes/BackGroundMenu.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Animations/Fonts/anothercastle31.ttf" type="DynamicFontData" id=7]
+[ext_resource path="res://Scripts/Slot.gd" type="Script" id=8]
+[ext_resource path="res://Scenes/EquipSlot.tscn" type="PackedScene" id=9]
+[ext_resource path="res://Scenes/StandSlotDa.tscn" type="PackedScene" id=15]
+
+[sub_resource type="DynamicFont" id=1]
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 7 )
+
+[node name="Control" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 5 )
+
+[node name="Control" parent="." instance=ExtResource( 6 )]
+margin_left = -327.0
+margin_top = -178.0
+margin_right = 313.0
+margin_bottom = 182.0
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="."]
+modulate = Color( 1, 1, 1, 0.454902 )
+margin_left = -537.0
+margin_top = -341.0
+margin_right = 1183.0
+margin_bottom = 744.0
+color = Color( 0, 0, 0, 1 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="."]
+position = Vector2( 584, 8 )
+scale = Vector2( 2.6, 2.6 )
+normal = ExtResource( 4 )
+
+[node name="Label3" type="Label" parent="."]
+visible = false
+margin_left = 394.2
+margin_top = 346.483
+margin_right = 695.2
+margin_bottom = 366.483
+custom_fonts/font = SubResource( 1 )
+text = "листать тут"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -296.0
+margin_top = -175.0
+margin_right = 48.0
+margin_bottom = 61.0
+rect_scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 1 )
+expand = true
+
+[node name="StandSlot11" parent="." instance=ExtResource( 15 )]
+margin_left = 1647.0
+margin_top = 240.0
+margin_right = 1647.0
+margin_bottom = 240.0
+id = 11
+
+[node name="InventoryBlock" type="Node2D" parent="."]
+
+[node name="InventContainer" type="GridContainer" parent="InventoryBlock"]
+margin_left = 312.0
+margin_top = 40.0
+margin_right = 513.0
+margin_bottom = 317.0
+custom_constants/vseparation = 3
+custom_constants/hseparation = 3
+columns = 6
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Slot1" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_right = 31.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot2" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_right = 65.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot3" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_right = 99.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot4" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_right = 133.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot5" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_right = 167.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot6" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_right = 201.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot7" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 35.0
+margin_right = 31.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot8" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 35.0
+margin_right = 65.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot9" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 35.0
+margin_right = 99.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot10" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 35.0
+margin_right = 133.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot11" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 35.0
+margin_right = 167.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot12" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 35.0
+margin_right = 201.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot13" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 70.0
+margin_right = 31.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot14" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 70.0
+margin_right = 65.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot15" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 70.0
+margin_right = 99.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot16" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 70.0
+margin_right = 133.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot17" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 70.0
+margin_right = 167.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot18" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 70.0
+margin_right = 201.0
+margin_bottom = 102.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot19" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 105.0
+margin_right = 31.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot20" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 105.0
+margin_right = 65.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot21" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 105.0
+margin_right = 99.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot22" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 105.0
+margin_right = 133.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot23" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 105.0
+margin_right = 167.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot24" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 105.0
+margin_right = 201.0
+margin_bottom = 137.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot25" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 140.0
+margin_right = 31.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot26" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 140.0
+margin_right = 65.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot27" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 140.0
+margin_right = 99.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot28" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 140.0
+margin_right = 133.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot29" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 140.0
+margin_right = 167.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot30" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 140.0
+margin_right = 201.0
+margin_bottom = 172.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot31" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 175.0
+margin_right = 31.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot32" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 175.0
+margin_right = 65.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot33" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 175.0
+margin_right = 99.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot34" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 175.0
+margin_right = 133.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot35" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 175.0
+margin_right = 167.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot36" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 175.0
+margin_right = 201.0
+margin_bottom = 207.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot37" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 210.0
+margin_right = 31.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot38" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 210.0
+margin_right = 65.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot39" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 210.0
+margin_right = 99.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot40" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 210.0
+margin_right = 133.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot41" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 210.0
+margin_right = 167.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot42" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 210.0
+margin_right = 201.0
+margin_bottom = 242.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot43" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_top = 245.0
+margin_right = 31.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot44" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 34.0
+margin_top = 245.0
+margin_right = 65.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot45" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 68.0
+margin_top = 245.0
+margin_right = 99.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot46" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 102.0
+margin_top = 245.0
+margin_right = 133.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot47" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 136.0
+margin_top = 245.0
+margin_right = 167.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="Slot48" type="TextureButton" parent="InventoryBlock/InventContainer"]
+margin_left = 170.0
+margin_top = 245.0
+margin_right = 201.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 31, 32 )
+texture_normal = ExtResource( 2 )
+script = ExtResource( 8 )
+
+[node name="EquipBlock" type="Node2D" parent="."]
+
+[node name="head" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 152.0
+margin_top = 112.0
+margin_right = 152.0
+margin_bottom = 112.0
+clas = "head"
+
+[node name="access" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 120.0
+margin_top = 104.0
+margin_right = 120.0
+margin_bottom = 104.0
+clas = "access"
+
+[node name="access2" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 184.0
+margin_top = 104.0
+margin_right = 184.0
+margin_bottom = 104.0
+clas = "access2"
+
+[node name="armor" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 168.0
+margin_top = 144.0
+margin_right = 168.0
+margin_bottom = 144.0
+clas = "armor"
+
+[node name="heart" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 136.0
+margin_top = 144.0
+margin_right = 136.0
+margin_bottom = 144.0
+clas = "heart"
+
+[node name="pelvis" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 152.0
+margin_top = 176.0
+margin_right = 152.0
+margin_bottom = 176.0
+clas = "pelvis"
+
+[node name="arm" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 104.0
+margin_top = 168.0
+margin_right = 104.0
+margin_bottom = 168.0
+clas = "arm"
+
+[node name="arm2" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 200.0
+margin_top = 168.0
+margin_right = 200.0
+margin_bottom = 168.0
+clas = "arm2"
+
+[node name="foot" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 136.0
+margin_top = 208.0
+margin_right = 136.0
+margin_bottom = 208.0
+clas = "foot"
+
+[node name="foot2" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 168.0
+margin_top = 208.0
+margin_right = 168.0
+margin_bottom = 208.0
+clas = "foot2"
+
+[node name="FoodSlot" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 72.0
+margin_top = 264.0
+margin_right = 72.0
+margin_bottom = 264.0
+clas = "food"
+
+[node name="FoodSlot2" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 104.0
+margin_top = 264.0
+margin_right = 104.0
+margin_bottom = 264.0
+clas = "food2"
+
+[node name="FoodSlot3" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 136.0
+margin_top = 264.0
+margin_right = 136.0
+margin_bottom = 264.0
+clas = "food3"
+
+[node name="FoodSlot4" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 168.0
+margin_top = 264.0
+margin_right = 168.0
+margin_bottom = 264.0
+clas = "food4"
+
+[node name="FoodSlot5" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 200.0
+margin_top = 264.0
+margin_right = 200.0
+margin_bottom = 264.0
+clas = "food5"
+
+[node name="FoodSlot6" parent="EquipBlock" instance=ExtResource( 9 )]
+margin_left = 232.0
+margin_top = 264.0
+margin_right = 232.0
+margin_bottom = 264.0
+clas = "food6"
+
+[connection signal="released" from="TouchScreenButton" to="." method="_on_TouchScreenButton_released"]

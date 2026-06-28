@@ -1,0 +1,100 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Scenes/BackGroundMenu.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scripts/HomeCustom.gd" type="Script" id=2]
+[ext_resource path="res://Textures/facads.png" type="Texture" id=3]
+[ext_resource path="res://Textures/windows.png" type="Texture" id=4]
+[ext_resource path="res://Textures/roofs.png" type="Texture" id=5]
+[ext_resource path="res://Textures/HouseDoor.png" type="Texture" id=6]
+[ext_resource path="res://Textures/ArrowButtonPressed.png" type="Texture" id=7]
+[ext_resource path="res://Textures/ArrowButton.png" type="Texture" id=8]
+[ext_resource path="res://Textures/PanelGeneralMenu.png" type="Texture" id=9]
+
+[node name="ChooseHome" type="CanvasLayer"]
+script = ExtResource( 2 )
+
+[node name="Control" parent="." instance=ExtResource( 1 )]
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Facads" type="Sprite" parent="."]
+position = Vector2( 329, 185 )
+scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 3 )
+hframes = 5
+frame = 4
+
+[node name="Roofs" type="Sprite" parent="Facads"]
+position = Vector2( 0, -97 )
+texture = ExtResource( 5 )
+hframes = 5
+frame = 2
+
+[node name="prev2" type="TouchScreenButton" parent="Facads/Roofs"]
+position = Vector2( -182.857, 37.5714 )
+scale = Vector2( 0.571428, 0.571428 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="next2" type="TouchScreenButton" parent="Facads/Roofs"]
+position = Vector2( 174.286, 55.8571 )
+rotation = -3.14159
+scale = Vector2( 0.571428, 0.571428 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="Windows" type="Sprite" parent="Facads"]
+position = Vector2( -81, -10 )
+texture = ExtResource( 4 )
+hframes = 10
+frame = 8
+
+[node name="prev3" type="TouchScreenButton" parent="Facads/Windows"]
+position = Vector2( -101.857, -13.4286 )
+scale = Vector2( 0.571428, 0.571428 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="next3" type="TouchScreenButton" parent="Facads/Windows"]
+position = Vector2( 255.286, 4.85715 )
+rotation = -3.14159
+scale = Vector2( 0.571428, 0.571428 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="Windows2" type="Sprite" parent="Facads/Windows"]
+position = Vector2( 162, 0 )
+texture = ExtResource( 4 )
+hframes = 10
+frame = 8
+
+[node name="prev" type="TouchScreenButton" parent="Facads"]
+position = Vector2( -182.857, 14.2857 )
+scale = Vector2( 0.571429, 0.571429 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="next" type="TouchScreenButton" parent="Facads"]
+position = Vector2( 174.286, 32.5714 )
+rotation = -3.14159
+scale = Vector2( 0.571429, 0.571429 )
+normal = ExtResource( 8 )
+pressed = ExtResource( 7 )
+
+[node name="HouseDoor" type="Sprite" parent="Facads"]
+position = Vector2( 0.571426, 3.42854 )
+texture = ExtResource( 6 )
+
+[node name="PanelGeneralMenu" type="Sprite" parent="."]
+position = Vector2( 319, 297 )
+rotation = 1.5708
+scale = Vector2( 0.8, 2.5 )
+texture = ExtResource( 9 )
+
+[connection signal="pressed" from="Facads/Roofs/prev2" to="." method="_on_prev2_pressed"]
+[connection signal="pressed" from="Facads/Roofs/next2" to="." method="_on_next2_pressed"]
+[connection signal="pressed" from="Facads/Windows/prev3" to="." method="_on_prev3_pressed"]
+[connection signal="pressed" from="Facads/Windows/next3" to="." method="_on_next3_pressed"]
+[connection signal="pressed" from="Facads/prev" to="." method="_on_prev_pressed"]
+[connection signal="pressed" from="Facads/next" to="." method="_on_next_pressed"]

@@ -1,0 +1,48 @@
+GDRE Tools v2.5.0
+Windows 10.0.26200, AMD Radeon(TM) Vega 8 Graphics, vulkan
+Opening file: C:/Users/AdminP/Downloads/SEDWC0122RTX.apk
+Multiple passing candidates for bytecode version 13:
+3.5.0-stable (a7aad78), 3.2.0-stable (5565f55)
+Choosing only one that matches engine version: 3.5.0-stable (a7aad78).
+Loaded 1287 imported files
+WARNING: No assembly file 'Stand Era Dream World.dll' found in any directory in C:/Users/AdminP/Downloads and no C# files found, assuming it's not a C# project
+   at: GDRESettings::load_project_dotnet_assembly (modules\gdsdecomp\utility\gdre_settings.cpp:2741)
+Detected Engine Version: 3.5.1.stable
+Detected Bytecode Revision: 3.5.0-stable (a7aad78)
+Extracted 2871 files, no errors detected!
+ERROR: Error decompiling code res://Scripts/HomeCustom.gdc: Invalid token
+   at: FakeGDScript::reload (modules\gdsdecomp\compat\fake_gdscript.cpp:153)
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     256
+Failed scripts:                         1
+Imported resources for export session:  1287
+Successfully converted:                 1286
+Lossy:                                  2
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     1
+-------------
+
+------
+
+Failed conversions:
+* res://Scripts/HomeCustom.gd
+  * Error decompiling code: Invalid token
+  * Errors:
+    ERROR: Error decompiling code res://Scripts/HomeCustom.gdc: Invalid token 
+       at: FakeGDScript::reload (modules\gdsdecomp\compat\fake_gdscript.cpp:153) 
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.5.1.stable to edit the project.
+
+*******************************************************************************
+

@@ -1,0 +1,314 @@
+[gd_scene load_steps=13 format=2]
+
+[ext_resource path="res://Scenes/BackGroundMenu.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Textures/PanelQuestion.png" type="Texture" id=2]
+[ext_resource path="res://Scripts/Outline.tres" type="Shader" id=3]
+[ext_resource path="res://Animations/Fonts/anothercastle31.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://Scenes/GameSettingsTheme.tres" type="Theme" id=5]
+[ext_resource path="res://Textures/TextLine.png" type="Texture" id=6]
+[ext_resource path="res://Scripts/AdminPanel.gd" type="Script" id=7]
+
+[sub_resource type="DynamicFont" id=1]
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 4 )
+
+[sub_resource type="ShaderMaterial" id=2]
+shader = ExtResource( 3 )
+shader_param/width = 1.0
+shader_param/outline_color = Color( 0.403922, 0.403922, 0.403922, 1 )
+
+[sub_resource type="DynamicFont" id=3]
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+extra_spacing_bottom = 3
+font_data = ExtResource( 4 )
+
+[sub_resource type="ShaderMaterial" id=5]
+shader = ExtResource( 3 )
+shader_param/width = 1.0
+shader_param/outline_color = Color( 0.321569, 0.321569, 0.321569, 1 )
+
+[sub_resource type="DynamicFont" id=4]
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 4 )
+
+[node name="Node2D" type="Node2D"]
+position = Vector2( -6, -11 )
+script = ExtResource( 7 )
+
+[node name="Control" parent="." instance=ExtResource( 1 )]
+margin_left = 0.0
+margin_top = 0.0
+margin_right = 640.0
+margin_bottom = 360.0
+
+[node name="LoginBox" type="Label" parent="."]
+margin_left = 52.0
+margin_top = 120.0
+margin_right = 156.0
+margin_bottom = 132.0
+rect_scale = Vector2( 0.9, 0.9 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 1 )
+text = "никнейм:"
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="LoginBox"]
+material = SubResource( 2 )
+margin_left = 110.0
+margin_top = -4.44446
+margin_right = 257.0
+margin_bottom = 17.5555
+texture = ExtResource( 6 )
+
+[node name="LoginText" type="LineEdit" parent="LoginBox"]
+margin_left = 116.333
+margin_top = 0.111107
+margin_right = 266.333
+margin_bottom = 19.1111
+rect_scale = Vector2( 0.9, 0.8 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+caret_blink = true
+caret_blink_speed = 0.5
+
+[node name="Server" type="Label" parent="."]
+visible = false
+margin_left = 272.0
+margin_top = 120.0
+margin_right = 376.0
+margin_bottom = 132.0
+rect_scale = Vector2( 0.9, 0.9 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 1 )
+text = "введите айпи	"
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Server"]
+material = SubResource( 2 )
+margin_left = -35.5556
+margin_top = 17.7778
+margin_right = 111.444
+margin_bottom = 39.7778
+texture = ExtResource( 6 )
+
+[node name="LoginText" type="LineEdit" parent="Server"]
+margin_left = -30.0
+margin_top = 20.0
+margin_right = 120.0
+margin_bottom = 39.0
+rect_scale = Vector2( 0.9, 0.8 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+caret_blink = true
+caret_blink_speed = 0.5
+
+[node name="IdBox" type="Label" parent="."]
+margin_left = 52.0
+margin_top = 144.0
+margin_right = 156.0
+margin_bottom = 156.0
+rect_scale = Vector2( 0.9, 0.9 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 1 )
+text = "айди:"
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="IdBox"]
+material = SubResource( 2 )
+margin_left = 110.0
+margin_top = -4.44446
+margin_right = 257.0
+margin_bottom = 17.5555
+texture = ExtResource( 6 )
+
+[node name="IdText" type="LineEdit" parent="IdBox"]
+margin_left = 116.333
+margin_top = 0.111107
+margin_right = 266.333
+margin_bottom = 19.1111
+rect_scale = Vector2( 0.9, 0.8 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+caret_blink = true
+caret_blink_speed = 0.5
+
+[node name="CountBox" type="Label" parent="."]
+margin_left = 52.0
+margin_top = 168.0
+margin_right = 156.0
+margin_bottom = 180.0
+rect_scale = Vector2( 0.9, 0.9 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 1 )
+text = "количество:"
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="CountBox"]
+material = SubResource( 2 )
+margin_left = 110.0
+margin_top = -4.44446
+margin_right = 257.0
+margin_bottom = 17.5555
+texture = ExtResource( 6 )
+
+[node name="CountBox" type="LineEdit" parent="CountBox"]
+margin_left = 116.333
+margin_top = 0.111107
+margin_right = 266.333
+margin_bottom = 19.1111
+rect_scale = Vector2( 0.9, 0.8 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+caret_blink = true
+caret_blink_speed = 0.5
+
+[node name="CheckBox" type="Label" parent="."]
+margin_left = 300.0
+margin_top = 120.0
+margin_right = 404.0
+margin_bottom = 132.0
+rect_scale = Vector2( 0.9, 0.9 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 1 )
+text = "промокод:"
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="CheckBox"]
+material = SubResource( 2 )
+margin_left = 110.0
+margin_top = -4.44446
+margin_right = 257.0
+margin_bottom = 17.5555
+texture = ExtResource( 6 )
+
+[node name="CheckBox" type="LineEdit" parent="CheckBox"]
+margin_left = 116.333
+margin_top = 0.111107
+margin_right = 266.333
+margin_bottom = 19.1111
+rect_scale = Vector2( 0.9, 0.8 )
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+caret_blink = true
+caret_blink_speed = 0.5
+
+[node name="CodeButton" type="TouchScreenButton" parent="."]
+material = SubResource( 5 )
+position = Vector2( 308, 168 )
+scale = Vector2( 0.9, 0.9 )
+normal = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Label" type="Label" parent="CodeButton"]
+margin_left = 4.0
+margin_top = 5.0
+margin_right = 84.0
+margin_bottom = 20.0
+rect_scale = Vector2( 0.8, 0.8 )
+custom_fonts/font = SubResource( 4 )
+text = "ввести"
+align = 1
+
+[node name="CodeButton3" type="TouchScreenButton" parent="."]
+visible = false
+material = SubResource( 5 )
+position = Vector2( 240, 168 )
+scale = Vector2( 0.9, 0.9 )
+normal = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Label" type="Label" parent="CodeButton3"]
+margin_left = 4.0
+margin_top = 5.0
+margin_right = 84.0
+margin_bottom = 20.0
+rect_scale = Vector2( 0.8, 0.8 )
+custom_fonts/font = SubResource( 4 )
+text = "войти"
+align = 1
+
+[node name="CodeButton4" type="TouchScreenButton" parent="."]
+visible = false
+material = SubResource( 5 )
+position = Vector2( 312, 168 )
+scale = Vector2( 0.9, 0.9 )
+normal = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Label" type="Label" parent="CodeButton4"]
+margin_left = 4.0
+margin_top = 5.0
+margin_right = 84.0
+margin_bottom = 20.0
+rect_scale = Vector2( 0.8, 0.8 )
+custom_fonts/font = SubResource( 4 )
+text = "создать"
+align = 1
+
+[node name="CodeButton2" type="TouchScreenButton" parent="."]
+material = SubResource( 5 )
+position = Vector2( 540, 120 )
+scale = Vector2( 0.9, 0.9 )
+normal = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Label" type="Label" parent="CodeButton2"]
+margin_left = 4.0
+margin_top = 5.0
+margin_right = 84.0
+margin_bottom = 20.0
+rect_scale = Vector2( 0.8, 0.8 )
+custom_fonts/font = SubResource( 4 )
+text = "ввести"
+align = 1
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color( 0.67451, 0, 0, 1 )
+margin_left = 257.0
+margin_top = 225.0
+margin_right = 449.0
+margin_bottom = 240.0
+custom_fonts/font = SubResource( 4 )
+text = "код успешно сгенерирован"
+
+[node name="Label3" type="Label" parent="."]
+visible = false
+modulate = Color( 0.67451, 0, 0, 1 )
+margin_left = 202.0
+margin_top = 71.0
+margin_right = 394.0
+margin_bottom = 86.0
+custom_fonts/font = SubResource( 4 )
+text = "код успешно сгенерирован"
+
+[node name="Trade" type="Node2D" parent="."]
+
+[connection signal="text_changed" from="LoginBox/LoginText" to="." method="_on_LoginText_text_changed"]
+[connection signal="text_changed" from="IdBox/IdText" to="." method="_on_IdText_text_changed"]
+[connection signal="text_changed" from="CountBox/CountBox" to="." method="_on_CountBox_text_changed"]
+[connection signal="text_changed" from="CheckBox/CheckBox" to="." method="_on_CheckBox_text_changed"]
+[connection signal="pressed" from="CodeButton" to="." method="_on_CodeButton_pressed"]
+[connection signal="pressed" from="CodeButton3" to="." method="_on_CodeButton3_pressed"]
+[connection signal="pressed" from="CodeButton4" to="." method="_on_CodeButton4_pressed"]
+[connection signal="pressed" from="CodeButton2" to="." method="_on_CodeButton2_pressed"]
